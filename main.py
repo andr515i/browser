@@ -11,7 +11,7 @@ class Browser(QMainWindow):
         super().__init__()
 
         # Set the main window title and dimensions
-        self.setWindowTitle("Gay Browser")
+        self.setWindowTitle("Simple Browser")
         self.setGeometry(0, 0, 1920, 1080)
 
         # Initialize the tab widget for managing browser tabs
